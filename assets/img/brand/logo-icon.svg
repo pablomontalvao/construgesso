@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 52" fill="none" role="img" aria-label="Logotipo Construgesso">
+  <defs>
+    <linearGradient id="construgesso-gold" x1="2" y1="49" x2="190" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C28320"/>
+      <stop offset="30%" stop-color="#DDA12E"/>
+      <stop offset="58%" stop-color="#EBBF5C"/>
+      <stop offset="84%" stop-color="#F8DC82"/>
+      <stop offset="100%" stop-color="#DEC06A"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M2 49 L79 3 L109 21 V10 H134 V36 L144 42 H156 L190 49 H144 L126 38.2 V18 H117 V34.8 L79 12 L17.3 49 Z"
+    fill="url(#construgesso-gold)"
+  />
+  <g fill="#FFFFFF">
+    <rect x="69.25" y="26" width="8" height="8.5" rx="0.4"/>
+    <rect x="80.75" y="26" width="8" height="8.5" rx="0.4"/>
+    <rect x="69.25" y="38" width="8" height="8.5" rx="0.4"/>
+    <rect x="80.75" y="38" width="8" height="8.5" rx="0.4"/>
+  </g>
+</svg>
