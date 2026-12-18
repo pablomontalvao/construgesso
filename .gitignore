@@ -1,0 +1,10 @@
+# Notas locais de briefing (não publicar no repositório)
+Construgesso.txt
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
